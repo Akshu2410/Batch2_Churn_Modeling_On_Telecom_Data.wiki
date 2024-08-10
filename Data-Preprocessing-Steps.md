@@ -7,7 +7,7 @@
 * Using Boxplot: Q3+(1.5*IQR) & Q1-(1.5*IQR)
 * Standardization: +/- 3 Sigma approach
 * Capping & Flooring
-6) Missing Value Treatment
+6) Missing Value Treatment : 
 * Remove records if NA's are less than 5%
 * Remove if NA's are 50% in any variable
 * Impute with Mean/Median, if variable is numeric and with Mode if variable is categorical
